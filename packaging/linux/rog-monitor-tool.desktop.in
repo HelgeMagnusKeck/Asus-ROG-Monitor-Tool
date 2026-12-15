@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=ROG Monitor Tool
+GenericName=Monitor Input Switch
+Comment=Switch the monitor's input from the tray
+Exec="@ROG_APP_DIR@/rog-monitor-tool"
+Icon=@ROG_APP_DIR@/rog-monitor-tool.png
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=monitor;display;input;HDMI;DisplayPort;DDC;ROG;ASUS;
+StartupWMClass=rog-monitor-tool

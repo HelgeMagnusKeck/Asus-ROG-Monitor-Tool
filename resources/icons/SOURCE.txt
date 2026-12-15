@@ -1,0 +1,5 @@
+rog.svg
+    The Republic of Gamers mark, from Simple Icons 13 (icons/republicofgamers.svg,
+    https://simpleicons.org), whose files are released under CC0 1.0. The mark
+    itself is a trademark of ASUSTeK Computer Inc.; it is shown here to name the
+    monitors the tool is for, and the tool is not ASUS's.

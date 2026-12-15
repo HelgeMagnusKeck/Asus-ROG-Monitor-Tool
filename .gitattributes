@@ -1,0 +1,7 @@
+# cmd.exe and Inno Setup want their files with CRLF line ends, whatever the
+# checkout was made on.
+*.cmd text eol=crlf
+*.iss text eol=crlf
+# Shell scripts keep LF line ends, also in a Windows checkout run from WSL.
+*.sh text eol=lf
+*.command text eol=lf

@@ -1,0 +1,16 @@
+# ROG Monitor Tool: DDC/CI for whoever sits at the machine.
+#
+# The tool talks to the monitor over the display adapter's I2C buses --
+# /dev/i2c-N, each a connector's DDC lines or a DisplayPort's AUX channel --
+# which are root's alone on a stock system. "uaccess" has logind hand them,
+# by ACL, to the user of the active local session, as it does the sound
+# cards and the cameras: nobody else, and nobody over ssh.
+#
+# Only the buses under a PCI device of the display class (0x03....): not the
+# mainboard's SMBus, with the memory's and the sensors' chips on it. It is
+# the rule ddcutil ships (60-ddcutil-i2c.rules), and does no harm beside it.
+#
+# Installed as /etc/udev/rules.d/60-rog-monitor-tool.rules by
+# publish/Linux/install.sh. The number matters: it has to come before
+# 73-seat-late.rules, which acts on the tag.
+ACTION!="remove", SUBSYSTEM=="i2c-dev", KERNEL=="i2c-[0-9]*", ATTRS{class}=="0x03*", TAG+="uaccess"

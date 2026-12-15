@@ -1,0 +1,4 @@
+# ddc.sh builds its image from this folder, and the image needs nothing of
+# it but the Dockerfile.
+*
+!Dockerfile
